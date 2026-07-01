@@ -1,0 +1,99 @@
+:root{
+    --bg: #0d1117;
+    --surface:#161b22;
+    --card:#21262d;
+    --primary:#ec4899;
+    --text: #f8f9fa;
+    --muted: #a8b3cf;
+    --border:#30363d;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+}
+
+.container{
+    width: 90%; /*Ajusta a largura da classe container*/
+    max-width: 1200px; /* Para monitores maiores a largura máxima é de 1200px*/
+    margin: auto;
+}
+
+.header{
+    position: sticky;
+    top: 0;
+
+    background-color: rgba(15, 23, 42, 95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    z-index: 999;
+}
+
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 0;
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+nav{
+    display: flex;
+    gap: 30px;
+}
+
+nav a{ /*Seleciona a tag <a> que está contida(dentro) da tag <nav>*/
+    color: var(--text);
+    text-decoration: none;
+    transition: 3s;
+}
+
+nav a:hover{ /*Adiciona um efeito ao passar o mouse sobre os links do menu*/
+    color: var(--primary);
+}
+
+.hero{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-container{
+    display: grid;
+    grid-template-columns: 350px 1fr;
+
+    gap: 80px;
+    align-items: center;
+}
+
+.hero-image{
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img{
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--primary);
+    box-shadow: 0 0 40px rgba(56, 189, 248, 3);
+}
